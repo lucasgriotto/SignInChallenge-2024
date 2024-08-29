@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SignInChallenge</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="error">Invalid credentials</string>
+    <string name="retry">Retry</string>
+    <string name="success">Yay! You are signed in</string>
+</resources>
